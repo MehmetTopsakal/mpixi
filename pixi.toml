@@ -103,5 +103,7 @@ pyqt6 = ">=6.9.1, <7"
 #gsas-ii = { git = "https://github.com/AdvancedPhotonSource/GSAS-II.git",  extras = ["useful"] }
 
 easyxrd = { path = "easyXRD", editable = true }
+tiled = { version = ">=0.2.24, <0.3", extras = ["client"] }
+bluesky-tiled-plugins = ">=2.0.16, <3"
 
 
