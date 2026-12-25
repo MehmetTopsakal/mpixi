@@ -60,11 +60,17 @@ jupyterlab-h5web = ">=12.8.0,<13"
 twine = ">=7.0.0,<8"
 
 pyopencl = ">=2026.1.3,<2027"
+pyqt6 = ">=6.9.1,<7"
+glances = ">=5.0.0,<6"
 
 
 
 [pypi-options]
 no-build-isolation = ["gsas-ii"]
+
+# conda-forge PyQt6 looks for Qt plugins in the wrong folder ("Could not find the Qt platform plugin xcb")
+[target.linux-64.activation.env]
+QT_PLUGIN_PATH = "$CONDA_PREFIX/lib/qt6/plugins"
 
 [target.linux-64.dependencies]
 intel-opencl-rt = ">=2026.1.1,<2027"
@@ -96,7 +102,6 @@ ipykernel = ">=7.3.0, <8"
 xraydb = ">=4.5.8, <5"
 papermill = ">=2.7.0, <3"
 qtawesome = ">=1.4.2, <2"
-pyqt6 = ">=6.9.1, <7"
 
 
 #easyxrd = { git = "https://github.com/MehmetTopsakal/easyXRD.git",  extras = ["notebook"] }
